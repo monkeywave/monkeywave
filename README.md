@@ -4,7 +4,10 @@ I'm a mobile security researcher passionate about automating and optimizing reve
 
 **What I’m currently working on:**  
 - [friTap](https://github.com/fkie-cad/friTap) — A powerful tool to facilitate network decryption for (mobile) apps.
-- [Sandroid](https://github.com/fkie-cad/sandroid_core) - An Android Sandbox for Automated Forensic, Malware, and Security Analysis 
+- [Sandroid](https://github.com/fkie-cad/sandroid_core) - An Android Sandbox for Automated Forensic, Malware, and Security Analysis
+- [Pakunoda](https://github.com/monkeywave/pakunoda) — Reconstructs Volatility 3 Linux kernel profiles directly from memory dumps using embedded type and symbol metadata.
+- [MemDiver](https://github.com/MemorySlice/MemDiver) — A memory forensics toolkit for differential analysis, cryptographic key recovery and verification, and Volatility 3 plugin synthesis.
+- [Memory Slice (`.msl`)](https://github.com/MemorySlice/memslice-spec) — An open format for process memory captures with memory maps, process metadata, explicit page acquisition states, and integrity verification. Supported by MemDiver and other analysis tools. 
 
   
 I’m constantly learning and exploring new ways to simplify TLS and end-to-end (E2E) decryption.  
